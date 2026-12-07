@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AniQuant: Visit the Universe of Anime</title>
+    <link rel="icon" type="image/png" href="images/logo_favicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="prstyles.css">
+    <link rel="stylesheet" href="catalogue_styles.css">
+</head>
+<body id="catalogueSearch">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top px-4 py-3">
+        <div class="container-lg">
+            <p class="text-primary h3 fw-bold m-2" id="aniquant"><a href="index.html" class="nav-link">AniQuant</a></p>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i>Home</i></a></li>
+                    <li class="nav-item"><a href="catalogue_page.html" class="nav-link"><i class="fa-solid fa-bars-staggered"></i>Catalogue</a></li>
+                    <li class="nav-item"><a href="favourites_page.html" class="nav-link"><i class="fa-solid fa-star"></i>Favourites</i></a></li>
+                </ul>
+            </div>
+            <div class="d-flex gap-2" id="navDiv"></div>
+        </div>
+    </nav>
+    <section class="anime-section py-5 mt-5">
+        <div class="anime-container d-flex"></div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+     <script src="script_certain_anime.js"></script>
+</body>
+</html>

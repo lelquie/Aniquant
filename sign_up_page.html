@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AniQuant: Visit the Universe of Anime</title>
+    <link rel="icon" type="image/png" href="images/logo_favicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="prstyles.css">
+    <link rel="stylesheet" href="sign_up_log_in_styles.css">
+</head>
+<body id="signUpPage">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top px-4 py-3">
+        <div class="container-lg">
+            <p class="text-primary h3 fw-bold m-2" id="aniquant"><a href="index.html" class="nav-link">AniQuant</a></p>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i>Home</i></a></li>
+                    <li class="nav-item"><a href="catalogue_page.html" class="nav-link"><i class="fa-solid fa-bars-staggered"></i>Catalogue</a></li>
+                    <li class="nav-item"><a href="favourites_page.html" class="nav-link"><i class="fa-solid fa-star"></i>Favourites</i></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section class="secondary-section py-4 mt-5">
+        <div class="form-div container container-lg text-center">
+            <p class="h1 text-white fw-bold mb-5">Sign Up</p>
+            <form class="p-3" id="formSignUp">
+                <div class="container text-center">
+                    <div class="container mt-3 mb-3">
+                        <input type="email" name="email" class="inputs w-50 m-2 bg-dark text-white p-1" id="email" placeholder="Your email">
+                        <p class="text-white fs-6" id="errortxtEm"></p>
+                    </div>
+                    <div class="container mt-3 mb-3">
+                        <input type="password" name="password" class="inputs w-50 m-2 bg-dark text-white p-1" id="password" placeholder="Your password">
+                        <p class="text-secondary fs-6">Use at least 5 charactres, do not use empty spaces</p>
+                        <p class="text-danger fs-5" id="errortxtPass"></p>
+                    </div>
+                    <div class="container mt-5 mb-4">
+                        <button type="submit" class="btn btn-dark text-white fw-bold rounded-pill border-1 border-white w-25 fs-5 p-2">Create Account</button>
+                    </div>
+                    <div class="container mt-2 mb-2">
+                        <span class="text-white">Already have an account? </span><a href="log_in_page.html" class="login text-primary text-decoration-none fw-bold">LOG IN</a>
+                    </div>
+                    <div class="container mt-5 mb-3">
+                        <p class="text-secondary">By creating an account you're agreeing to our <a href="policy_rights.html" class="text-primary ">Terms of Use</a> & <a href="policy_rights.html" class="text-primary">Privacy Policy</a>,<br> and you confirm that you are at least 18 years of age.</p>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+    <section class="multi-column text-center container-fluid py-3">
+        <div class="container container">
+            <div class="row">
+                <div class="col-12 col-md-3 mb-4 text-start">
+                    <p class="text-white fs-4">Genre</p>
+                    <ul class="anime-list list-unstyled text-secondary fs-5"></ul>
+                </div>
+                <div class="col-12 col-md-3 mb-4 text-start">
+                    <p class="text-white fs-4">Top Charts Anime</p>
+                    <ul class="animeNames-list list-unstyled text-secondary fs-5"></ul>
+                </div>
+                <div class="col-12 col-md-3 mb-4 text-start">
+                    <p class="text-white fs-4">Navigation</p>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-1"><a href="#universe" class="listItem text-secondary nav-link">Home</a></li>
+                        <li class="mb-1"><a href="favourites_page.html" class="listItem text-secondary nav-link">Favourites</a></li>
+                        <li class="mb-1"><a href="#allrights" class="listItem text-secondary nav-link">Terms of Service</a></li>
+                        <li class="mb-1"><a href="#allrights" class="listItem text-secondary nav-link">Privacy Policy</a></li>
+                        <li class="mb-1"><a href="#aboutUs" class="listItem text-secondary nav-link">About us</a></li>
+                    </ul>
+                    <p class="text-white fs-4">Account</p>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-1"><a href="sign_up_page.html" class="listItem text-secondary nav-link">Create Account</a></li>
+                        <li class="mb-1"><a href="log_in_page.html" class="listItem text-secondary nav-link">Log In</a></li>
+                    </ul>
+                    <p class="text-white fs-4">Pages</p>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-1"><a href="catalogue_page.html" class="listItem text-secondary nav-link">Full Library</a></li>
+                        <li class="mb-1"><a href="catalogue_page.html" class="listItem text-secondary nav-link">Search</a></li>
+                        <li class="mb-1"><a href="#topAnimes" class="listItem text-secondary nav-link">Top Animes</a></li>
+                        <li class="mb-1"><a href="#universe" class="listItem text-secondary nav-link">Home</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-3 mb-4 text-start">
+                    <img src="images/logo_favicon.png" alt="AniQuant" width="300" height="200" class="mb-2">
+                    <p class="text-white fw-bold fs-4 mb-1">AniQuant</p>
+                    <p class="text-secondary">Your ultimate anime universe. Search, explore and save your favourite series and movies.</p>
+                    <div class="d-flex gap-3 mt-2">
+                        <a href="#" class="text-secondary fs-5"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="text-secondary fs-5"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="text-secondary fs-5"><i class="fa-brands fa-discord"></i></a>
+                        <a href="#" class="text-secondary fs-5"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="info container-lg bg-dark mt-4 py-3">
+        <div class="container d-flex justify-content-between">
+            <div>
+                <p class="techs h3 text-secondary fw-bold">Quant Techs |<br class="d-md-none"> <span class="text-primary">&#169; AniQuant LLC</span></p>
+            </div>
+            <div>
+                <p class="infoUs h3 text-secondary" id="aboutUs">Info about Us</p>
+            </div>
+        </div>
+        <div class="covering">
+            <div class="compinfo container d-flex mt-4">
+                <div class="container">
+                    <p class="txt text-secondary">Welcome to AniQuant, your ultimate destination for discovering the best in anime. Whether you're a lifelong fan or just beginning your anime journey, AniQuant offers an extensive catalog of top-tier anime series and movies. From action-packed adventures like Naruto and One Piece to fan-favorites such as Demon Slayer and Attack on Titan, we bring the entire world of anime right to your fingertips. With thousands of titles to explore, you'll always find something for every mood and taste — whether you're into heart-pounding action, touching romance, or gripping mysteries.</p>
+                    <p class="txt text-secondary">At AniQuant, we take pride in being the go-to platform for anime lovers around the world. Dive into a wide variety of genres including fantasy, slice of life, and sci-fi, ensuring there's always something new to discover. With up-to-date information pulled straight from the largest anime databases, you'll never miss a moment of the latest releases.</p>
+                </div>
+                <div class="container">
+                    <p class="txt text-secondary">Our selection goes beyond just series — explore a handpicked collection of anime movies that showcase the very best in animation and storytelling. Search, save your favorites, and build your personal anime list anytime, anywhere, across all your devices.</p>
+                    <p class="txt text-secondary">Beyond search, AniQuant is a hub for everything anime. Stay updated with the latest on new seasons, upcoming premieres, and trending titles. Join the AniQuant community and immerse yourself in a world where anime is more than just a genre — it's a lifestyle.</p>
+                </div>
+            </div>
+        </div>
+        <div class="coverDiv container d-flex">
+            <button class="btn nav-link text-secondary fs-4" id="detailsBtn">More Details</button>
+        </div>
+    </section>
+    <footer class="footer d-flex container-fluid p-3 bg-dark text-center">
+        <div class="container">
+            <p class="text-primary fw-bold fs-5" id="allrights">&#169; 2026 AniQuant.<br class="d-md-none"> &#174; All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="script_movies_anilist.js"></script>
+    <script src="script_sign_up.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+:root {
+    --bs-primary: #7c3aed;
+    --bs-primary-rgb: 124, 58, 237;
+    --bs-dark: #000000;
+    --bs-dark-rgb: 0, 0, 0;
+    --my-purple: #7c3aed;
+    --my-grey: #6C757D;
+}
+.inputs{
+    border-bottom-color: var(--my-grey);
+    border-right: none;
+    border-top: none;
+    border-left: none;
+    outline: none;
+    box-shadow: none;
+}
+.nav-link{
+    cursor: pointer;
+    position: relative;
+}
+.managingUl {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: #111;
+    padding: 10px;
+    border-radius: 8px;
+    min-width: 150px;
+}
+.nav-link:hover .managingUl {
+    display: block !important;
+}
