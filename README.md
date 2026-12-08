@@ -34,7 +34,7 @@ Login and favourites are a **localStorage demo, not real authentication**. Accou
 
 ## Live demo
 
-not filled yet
+link: https://lelquie.github.io/Aniquant/
 
 ## Known limitations
 
